@@ -183,3 +183,14 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 *.png
+*.png
+*.png
+scripts/boxcox_NH4_MGN.png
+scripts/boxcox_NOx_MGN.png
+scripts/histogramas_NH4_NOx.png
+scripts/qqplot_boxcox_NH4_MGN.png
+scripts/qqplot_boxcox_NOx_MGN.png
+scripts/qqplot_NH4_MGN.png
+scripts/qqplot_NOx_MGN.png
+scripts/serie_temporal_NH4_NOx.png
+scripts/serie_temporal_NH4_NOx_juntos.png
